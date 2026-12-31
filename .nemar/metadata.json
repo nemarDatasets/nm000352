@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "IEEG004: A library of human electrocorticographic data and analyses (Kai J. Miller) - calibrated task subset",
-  "description": "A BIDS-formatted subset of Kai J. Miller's library of human electrocorticographic (ECoG) data, covering six calibrated task archives: finger flexion, hand gestures, motor imagery, basic motor movement, and speech (verb generation and noun reading). It contains 111 recordings from 24 epilepsy patients with subdural electrode grids, recorded at 1 kHz at Harborview Hospital in Seattle. Signals are scaled to physical units and accompanied by events, channel, and electrode position files.",
-  "methods_description": "Subdural ECoG was recorded from patients undergoing clinical monitoring for medically refractory epilepsy, using Synamps2 amplifiers at 1000 Hz with a built-in 0.15-200 Hz band pass and BCI2000 software. Source MATLAB files were converted to BrainVision format with MNE-BIDS. Data were scaled once to volts, and no filtering, resampling, or re-referencing was applied.",
+  "description": "A calibrated subset of Kai J. Miller's library of human electrocorticographic (ECoG) data, comprising 111 recordings from 24 epilepsy patients with subdural electrode grids. Tasks include finger flexion, hand gestures, motor movement and imagery, and verb generation/noun reading, all recorded at 1 kHz on Synamps2 amplifiers. The data were converted from MATLAB files to BIDS (BrainVision format) with physical-unit calibration, events, and electrode positions.",
+  "methods_description": "Subdural ECoG grids and strips were recorded in patients at Harborview Hospital with Synamps2 amplifiers at 1000 Hz (built-in 0.15-200 Hz band pass) using BCI2000, while patients performed cued motor, imagery, gesture, and language tasks. Source MATLAB files were scaled to volts (0.0298 microvolts per amplifier unit) and written to BrainVision with MNE-BIDS, with no filtering, resampling, or re-referencing.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,32 +29,20 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     },
     {
-      "term": "motor movement"
-    },
-    {
       "term": "motor imagery"
     },
     {
       "term": "finger flexion"
     },
     {
-      "term": "hand gestures"
-    },
-    {
-      "term": "verb generation"
-    },
-    {
-      "term": "noun reading"
-    },
-    {
-      "term": "speech and language"
+      "term": "language"
     }
   ],
   "related_identifiers": [
     {
       "identifier": "10.1038/s41562-019-0678-3",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000352",
@@ -157,8 +145,7 @@
     ".vmrk",
     ".wav",
     ".win",
-    ".xml",
-    ".yml"
+    ".xml"
   ],
-  "source_hash": "b2b284393c5c2b3d8649ee445c84076c979bea227428f28dad6183d6786082b8"
+  "source_hash": "0cb639b5d3413ae927c856979eccb39b0a378cb0050347bdb496d17bea5ed1ea"
 }
